@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Furry World - Clínica Veterinaria</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="./static/css/index.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar navbar-expand-lg">
+            <div class="container">
+                <a class="navbar-brand" href="#">
+                    <i class="fas fa-paw me-2"></i>
+                    Furry World
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item">
+                            <a class="nav-link" href="#inicio">Inicio</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#servicios">Servicios</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#tienda">Tienda</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#contacto">Contacto</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="templates/login.html"><i class="fas fa-user me-1"></i>Iniciar Sesión</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <section class="hero-section" id="inicio">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <h1 class="display-4 fw-bold">Cuidamos a tus mascotas como si fueran nuestras</h1>
+                    <p class="lead my-4">En Furry World ofrecemos servicios veterinarios de calidad con el máximo cariño y profesionalidad para tus mejores amigos.</p>
+                    <a href="#contacto" class="btn btn-secondary btn-lg me-3">Solicitar Cita</a>
+                    <a href="#servicios" class="btn btn-outline-light btn-lg">Nuestros Servicios</a>
+                </div>
+                <div class="col-lg-6">
+                    <div id="carouselExampleCaptions" class="carousel slide" data-bs-ride="carousel">
+                        <div class="carousel-indicators">
+                            <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                            <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                            <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2" aria-label="Slide 3"></button>
+                        </div>
+                        <div class="carousel-inner rounded-3">
+                            <div class="carousel-item active">
+                                <img src="./static/img/OIP (1).webp" class="d-block w-100" alt="Veterinario atendiendo a un perro">
+                                <div class="carousel-caption d-none d-md-block">
+                                    <h5>Atención veterinaria especializada</h5>
+                                    <p>Contamos con profesionales altamente cualificados para el cuidado de tu mascota.</p>
+                                </div>
+                            </div>
+                            <div class="carousel-item">
+                                <img src="./static/img/OIP.webp" class="d-block w-100" alt="Mascotas felices">
+                                <div class="carousel-caption d-none d-md-block">
+                                    <h5>Tu mascota en las mejores manos</h5>
+                                    <p>Amamos a los animales y nos dedicamos a su bienestar integral.</p>
+                                </div>
+                            </div>
+                            <div class="carousel-item">
+                                <img src="/furry world veterinaria/static/img/pets-pictures-mnv1zcv9ij7dq136.jpg" class="d-block w-100" alt="Instalaciones modernas">
+                                <div class="carousel-caption d-none d-md-block">
+                                    <h5>Instalaciones de última generación</h5>
+                                    <p>Equipamiento moderno para diagnósticos precisos y tratamientos efectivos.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="prev">
+                            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                            <span class="visually-hidden">Previous</span>
+                        </button>
+                        <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="next">
+                            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                            <span class="visually-hidden">Next</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="servicios" class="py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center section-title">Nuestros Servicios</h2>
+            <div class="row">
+                <div class="col-md-4">
+                    <div class="card service-card h-100 text-center p-4">
+                        <div class="service-icon">
+                            <i class="fas fa-stethoscope"></i>
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title">Consulta Veterinaria</h5>
+                            <p class="card-text">Exámenes completos, diagnóstico y tratamiento para mantener a tu mascota saludable.</p>
+                            <a href="#" class="btn btn-primary">Más información</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card service-card h-100 text-center p-4">
+                        <div class="service-icon">
+                            <i class="fas fa-syringe"></i>
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title">Vacunación</h5>
+                            <p class="card-text">Programa completo de vacunación para proteger a tu mascota de enfermedades.</p>
+                            <a href="#" class="btn btn-primary">Más información</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card service-card h-100 text-center p-4">
+                        <div class="service-icon">
+                            <i class="fas fa-cut"></i>
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title">Cirugía</h5>
+                            <p class="card-text">Procedimientos quirúrgicos con anestesia segura y cuidados postoperatorios.</p>
+                            <a href="#" class="btn btn-primary">Más información</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="row mt-4">
+                <div class="col-md-4">
+                    <div class="card service-card h-100 text-center p-4">
+                        <div class="service-icon">
+                            <i class="fas fa-teeth"></i>
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title">Odontología</h5>
+                            <p class="card-text">Cuidado dental profesional: limpieza, extracciones y tratamientos periodontales.</p>
+                            <a href="#" class="btn btn-primary">Más información</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card service-card h-100 text-center p-4">
+                        <div class="service-icon">
+                            <i class="fas fa-dog"></i>
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title">Peluquería</h5>
+                            <p class="card-text">Servicios de baño, corte de pelo y uñas para que tu mascota luzca radiante.</p>
+                            <a href="#" class="btn btn-primary">Más información</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card service-card h-100 text-center p-4">
+                        <div class="service-icon">
+                            <i class="fas fa-home"></i>
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title">Guardería</h5>
+                            <p class="card-text">Espacio seguro y divertido para tu mascota cuando no puedes estar con ella.</p>
+                            <a href="#" class="btn btn-primary">Más información</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-5">
+        <div class="container">
+            <h2 class="text-center section-title">Preguntas Frecuentes</h2>
+            <div class="row">
+                <div class="col-lg-8 mx-auto">
+                    <div class="accordion accordion-flush" id="accordionFlushExample">
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseOne" aria-expanded="false" aria-controls="flush-collapseOne">
+                                    ¿Con qué frecuencia debo llevar a mi mascota al veterinario?
+                                </button>
+                            </h2>
+                            <div id="flush-collapseOne" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
+                                <div class="accordion-body">
+                                    Se recomienda una visita anual para mascotas adultas sanas. Los cachorros, animales mayores o con condiciones médicas requieren visitas más frecuentes. Consulta con nuestro equipo para un plan personalizado.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseTwo" aria-expanded="false" aria-controls="flush-collapseTwo">
+                                    ¿Qué vacunas necesita mi mascota?
+                                </button>
+                            </h2>
+                            <div id="flush-collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
+                                <div class="accordion-body">
+                                    El esquema de vacunación varía según la especie, edad y estilo de vida. Para perros, las esenciales incluyen rabia, moquillo y parvovirus. Para gatos, panleucopenia, calicivirus y rinotraqueitis. Te asesoraremos sobre el plan adecuado.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseThree" aria-expanded="false" aria-controls="flush-collapseThree">
+                                    ¿Ofrecen servicios de emergencia?
+                                </button>
+                            </h2>
+                            <div id="flush-collapseThree" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
+                                <div class="accordion-body">
+                                    Sí, contamos con servicio de urgencias 24/7 para atender emergencias veterinarias. Llama al (123) 456-7890 para recibir instrucciones inmediatas.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="tienda" class="py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center section-title">Productos Destacados</h2>
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100">
+                        <img src="https://via.placeholder.com/300x200" class="card-img-top" alt="Alimento premium para perros">
+                        <div class="card-body">
+                            <h5 class="card-title">Alimento Premium para Perros</h5>
+                            <p class="card-text">Nutrición balanceada con ingredientes naturales para todas las razas y edades.</p>
+                            <p class="card-text"><strong>$55.900</strong></p>
+                            <a href="#" class="btn btn-primary">Comprar</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100">
+                        <img src="https://via.placeholder.com/300x200" class="card-img-top" alt="Juguetes para gatos">
+                        <div class="card-body">
+                            <h5 class="card-title">Juguetes Interactivos para Gatos</h5>
+                            <p class="card-text">Estimula el instinto natural de caza de tu felino con estos juguetes seguros.</p>
+                            <p class="card-text"><strong>$12.500</strong></p>
+                            <a href="#" class="btn btn-primary">Comprar</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100">
+                        <img src="https://via.placeholder.com/300x200" class="card-img-top" alt="Cama ortopédica para mascotas">
+                        <div class="card-body">
+                            <h5 class="card-title">Cama Ortopédica para Mascotas</h5>
+                            <p class="card-text">Soporte ergonómico para articulaciones, ideal para mascotas mayores o con problemas articulares.</p>
+                            <p class="card-text"><strong>$45.000</strong></p>
+                            <a href="#" class="btn btn-primary">Comprar</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center mt-4">
+                <a href="./index_car.html" class="btn btn-secondary btn-lg">Ver Todos los Productos</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="contacto" class="py-5">
+        <div class="container">
+            <h2 class="text-center section-title">Contacto</h2>
+            <div class="row">
+                <div class="col-md-6">
+                    <div class="card p-4">
+                        <h4 class="mb-4">Solicita una cita</h4>
+                        <form>
+                            <div class="mb-3">
+                                <label for="nombre" class="form-label">Nombre completo</label>
+                                <input type="text" class="form-control" id="nombre" required>
+                            </div>
+                            <div class="mb-3">
+                                <label for="email" class="form-label">Correo electrónico</label>
+                                <input type="email" class="form-control" id="email" required>
+                            </div>
+                            <div class="mb-3">
+                                <label for="telefono" class="form-label">Teléfono</label>
+                                <input type="tel" class="form-control" id="telefono">
+                            </div>
+                            <div class="mb-3">
+                                <label for="mascota" class="form-label">Tipo de mascota</label>
+                                <select class="form-select" id="mascota">
+                                    <option selected>Selecciona...</option>
+                                    <option value="perro">Perro</option>
+                                    <option value="gato">Gato</option>
+                                    <option value="otro">Otro
+                                    <label for="cual"></label>
+                                    </option>
+                                </select>
+                            </div>
+                            <div class="mb-3">
+                                <label for="mensaje" class="form-label">Mensaje</label>
+                                <textarea class="form-control" id="mensaje" rows="4"></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary">Enviar solicitud</button>
+                        </form>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="card p-4 h-100">
+                        <h4 class="mb-4">Información de contacto</h4>
+                        <div class="mb-4">
+                            <h5><i class="fas fa-map-marker-alt me-2 text-primary"></i> Dirección</h5>
+                            <p>Calle Veterinaria 123, Ciudad Animal</p>
+                        </div>
+                        <div class="mb-4">
+                            <h5><i class="fas fa-phone me-2 text-primary"></i> Teléfono</h5>
+                            <p>(123) 456-7890</p>
+                        </div>
+                        <div class="mb-4">
+                            <h5><i class="fas fa-envelope me-2 text-primary"></i> Email</h5>
+                            <p>veterinaria@furryworld.com</p>
+                        </div>
+                        <div class="mb-4">
+                            <h5><i class="fas fa-clock me-2 text-primary"></i> Horario</h5>
+                            <p>Lunes a Viernes: 9:00 - 20:00<br>
+                            Sábados: 9:00 - 14:00<br>
+                            Domingos: Urgencias 24/7</p>
+                        </div>
+                        <div class="mt-4">
+                            <h5>Síguenos en redes sociales</h5>
+                            <div class="social-icons">
+                                <a href="#"><i class="fab fa-facebook"></i></a>
+                                <a href="#"><i class="fab fa-instagram"></i></a>
+                                <a href="#"><i class="fab fa-twitter"></i></a>
+                                <a href="#"><i class="fab fa-youtube"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <h5><i class="fas fa-paw me-2"></i> Furry World</h5>
+                    <p>Clínica veterinaria dedicada al cuidado integral de tus mascotas. Amor, profesionalidad y los mejores tratamientos.</p>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <h5>Enlaces rápidos</h5>
+                    <div class="footer-links">
+                        <p><a href="#inicio">Inicio</a></p>
+                        <p><a href="#servicios">Servicios</a></p>
+                        <p><a href="#tienda">Tienda</a></p>
+                        <p><a href="#contacto">Contacto</a></p>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <h5>Suscríbete a nuestro boletín</h5>
+                    <p>Recibe consejos para el cuidado de tu mascota y ofertas especiales.</p>
+                    <div class="input-group mb-3">
+                        <input type="email" class="form-control" placeholder="Tu correo electrónico">
+                        <button class="btn btn-secondary" type="button">Suscribirse</button>
+                    </div>
+                </div>
+            </div>
+            <hr class="my-4">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <p>&copy; @ 2025 Todos los derechos reservados Dayanna Tautiva.</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+    
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>
